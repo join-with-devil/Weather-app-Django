@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url('https://www.shutterstock.com/image-photo/forecast-concept-collage-photos-different-600nw-2473489147.jpg');
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+form{
+    border: 1px solid ;
+    height: 400px;
+    width: 500;
+    padding: 70px 3%;
+    line-height: 50px;
+    border-radius: 25px;
+}
+label{
+    font-size: 18px;
+    font-weight: 700;
+}
+input{
+    height: 30px;
+    width: 200px;
+    border-radius: 20px;
+    padding-left: 10px;
+}
+button{
+    height: 30px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 120px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 700;
+    background-color: skyblue;
+}
+p{
+    font-size: 18px;
+    font-weight: 600;
+}

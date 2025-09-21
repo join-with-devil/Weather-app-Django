@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url('https://t3.ftcdn.net/jpg/03/50/31/58/360_F_350315847_eo74yoI3NoaV9NFVSHj5DItIxwh6VUG0.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+form{
+    border: 2px solid;
+    height: 450px;
+    width: 400px;
+    line-height: 40px;
+    display: flex;
+    padding: 15px 3%;
+    border-radius: 20px;
+    flex-direction: column;
+    background-color: rgba(39, 168, 219, 0.616);
+}
+form .helptext #id_username_error ul li{
+    list-style:none;
+
+}
+input{
+    height: 30px;
+    width: 270px;
+    border-radius: 20px;
+    padding-left: 10px;
+    font-size: 15px;
+}
+form .helptext{
+    display: none;
+}
+form label{
+    font-size: 17px;
+    font-weight: 700;
+}
+button{
+    height: 30px;
+    width: 150px;
+    border-radius: 20px;
+    font-weight: 800;
+    font-size: 13px;
+    background-color: darkgreen;
+    color: white;
+}

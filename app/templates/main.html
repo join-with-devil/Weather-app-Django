@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather_Forcast</title>
+    <link rel="stylesheet" href="{% static 'stylesheet/main.css' %}">
+</head>
+<body>
+    <nav>
+        <h1>Weather Details </h1>
+        <a href="{% url 'out' %}"><button class="btn">Logout</button></a>
+    </nav>
+    <div class="main">
+        <h2 style="font-style: italic;">Weather_Forcast</h2>
+        <form action="" method="POST">
+            {% csrf_token %}
+            <label for="">City : </label>
+            <input type="text" name="city" id="">
+            <button type="submit">Search</button>
+        </form><br>
+        <div class="img">
+            <p>{{weather}}</p>
+            <img src="{% static 'img/' %}{{icon_new}}" alt="img">
+            <p>{{place}}</p> <br>
+            <p>Temp : {{temp}} :o C</p>
+        </div>
+        <section class="sec">
+            <div class="left">
+                <p>Humidity :{{humidity}}</p>
+                <img src="{% static 'img/humidity.png' %}" alt="">
+            </div>
+            <div class="right">
+                <p>Wind_Speed : {{wind}}</p>
+                <img src="{% static 'img/wind.png' %}" alt="">
+            </div>
+        </section>
+    </div>
+</body>
+</html>
